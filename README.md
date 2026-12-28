@@ -25,6 +25,8 @@ python3 -m pytest test_pool_heat_calculator.py  # or: python3 test_pool_heat_cal
 - `data/pool-heating-energy-model.csv` — thermal energy and electricity at COP 3/5/8 for 15–100 m³ pools and 1/3/5/10 K temperature rises.
 - `data/pool-turnover-reference.csv` — flow rates for 4/6/8/12-hour turnovers and circulation times at fixed flow rates.
 
+Companion dataset on Kaggle: https://www.kaggle.com/datasets/wanywang/pool-heating-and-turnover-reference-data
+
 ## Model and limits
 
 Heating 1 m³ of water by 1 K requires ≈1.163 kWh of thermal energy (1,000 kg × 4.186 kJ/kg·K ÷ 3,600). Electricity = thermal energy ÷ COP. Heat losses (evaporation, convection, radiation), climate, covers and equipment part-load behaviour are **not** modelled, so real consumption will be higher — sometimes substantially outdoors. COP here is a scenario input, not a rating of any product. Turnover time is a planning heuristic, not a water-quality guarantee; follow local codes and equipment manuals.
