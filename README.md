@@ -26,6 +26,8 @@ python3 -m pytest test_pool_heat_calculator.py  # or: python3 test_pool_heat_cal
 - `data/pool-turnover-reference.csv` — flow rates for 4/6/8/12-hour turnovers and circulation times at fixed flow rates.
 
 Companion dataset on Kaggle: https://www.kaggle.com/datasets/wanywang/pool-heating-and-turnover-reference-data
+Companion dataset on Zenodo (DOI): https://doi.org/10.5281/zenodo.25734771
+Companion dataset on Figshare (DOI): https://doi.org/10.6084/m9.figshare.35502049
 
 ## Model and limits
 
